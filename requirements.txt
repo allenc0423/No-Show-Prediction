@@ -1,0 +1,6 @@
+pyspark>=4.0
+scikit-learn
+pandas<3
+numpy
+pyarrow
+matplotlib

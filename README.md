@@ -8,4 +8,4 @@ Data: https://www.kaggle.com/datasets/joniarroba/noshowappointments (`KaggleV2-M
 
 To run: open `noshow_spark_vs_sklearn.ipynb` in Colab and run all (it installs PySpark and asks for the CSV). Our run is in `results/` (12 vCPUs, Spark 4.3.0, scikit-learn 1.6.1).
 
-`python plots.py results report` remakes the figures and tables. The report source is in `report/`, and the final PDF and slides are in `docs/`.
+
